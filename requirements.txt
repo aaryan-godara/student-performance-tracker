@@ -1,0 +1,24 @@
+# FastAPI and server
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+psycopg2-binary
+
+# Validation
+pydantic
+pydantic-settings
+python-dotenv
+email-validator
+
+# Dashboard
+dash
+plotly
+pandas
+
+# Testing
+pytest
+httpx
+hypothesis
+faker
